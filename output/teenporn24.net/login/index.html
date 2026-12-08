@@ -1,0 +1,48 @@
+<strong class="popup-title">Login</strong>
+<div class="popup-holder">
+	<form action="https://teenporn24.net/login/" data-form="ajax" method="post">
+		<div class="generic-error hidden">
+					</div>
+		<div>
+			<div class="row">
+				<label for="login_username" class="field-label required">Username</label>
+				<input type="text" name="username" id="login_username" onclick="loadRecaptchaOnce();" class="textfield" placeholder="please enter login here"/>
+				<div class="field-error down"></div>
+			</div>
+
+			<div class="row">
+				<label for="login_pass" class="field-label required">Password</label>
+				<input type="password" name="pass" id="login_pass" class="textfield"/>
+				<div class="field-error down"></div>
+			</div>
+
+							<div class="row">
+					<input type="checkbox" name="remember_me" id="login_remember_me" class="checkbox" value="1"/>
+					<label for="login_remember_me">remember me</label>
+				</div>
+			
+							<div class="row">
+					<label>Please confirm that you are a Human by entering security code from the image below.</label>
+					<div class="captcha-control">
+													<div data-name="code">
+								<div data-recaptcha-key="6LfIKqYUAAAAADbg5Si78CpWr6vOTIzFvLglwFwH" data-recaptcha-theme="dark"></div>
+								<div class="field-error down"></div>
+							</div>
+											</div>
+				</div>
+			
+			<div class="bottom">
+				<input type="hidden" name="action" value="login"/>
+				<input type="hidden" name="email_link" value="https://teenporn24.net/email/"/>
+				<input type="submit" class="submit" value="Log in"/>
+				<div class="links">
+					<p><a href="../signup/index.html" data-original-href="https://teenporn24.net/signup/" data-fancybox="ajax">Not a member yet? Sign up now for free!</a></p>
+					<p>
+						<a href="../reset-password/index.html" data-original-href="https://teenporn24.net/reset-password/" data-fancybox="ajax">Forgot password?</a> /
+						<a href="../resend-confirmation/index.html" data-original-href="https://teenporn24.net/resend-confirmation/" data-fancybox="ajax">Missing confirmation email?</a>
+					</p>
+				</div>
+			</div>
+		</div>
+	</form>
+</div>

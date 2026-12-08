@@ -1,0 +1,45 @@
+<strong class="popup-title">Register</strong>
+	<div class="popup-holder">
+		<form action="https://teenporn24.net/signup/" data-form="ajax" method="post">
+			<div class="generic-error hidden"></div>
+			<div>
+				<div class="row">
+					<label for="signup_username" class="field-label required">Username</label>
+					<input type="text" name="username" id="signup_username" class="textfield" maxlength="100" placeholder="your login name, you can use email here"/>
+					<div class="field-error down"></div>
+				</div>
+
+				<div class="row">
+					<label for="signup_pass" class="field-label required">Password</label>
+					<input type="password" name="pass" id="signup_pass" class="textfield" placeholder="at least 5 characters please"/>
+					<div class="field-error down"></div>
+				</div>
+
+				<div class="row">
+					<label for="signup_pass2" class="field-label required">Password confirmation</label>
+					<input type="password" name="pass2" id="signup_pass2" class="textfield" placeholder="re-type your password"/>
+					<div class="field-error down"></div>
+				</div>
+
+				<div class="row">
+					<label for="signup_email" class="field-label required">Email</label>
+					<input type="text" name="email" id="signup_email" class="textfield" maxlength="100" placeholder="will be used to restore your password if needed"/>
+					<div class="field-error down"></div>
+				</div>
+
+				
+									<div class="bottom">
+						<label>Please confirm that you are a Human by entering security code from the image below.</label>
+						<div class="captcha-control">
+															<div data-name="code">
+									<div data-recaptcha-key="6LfIKqYUAAAAADbg5Si78CpWr6vOTIzFvLglwFwH" data-recaptcha-theme="dark"></div>
+									<div class="field-error down"></div>
+								</div>
+														<input type="hidden" name="action" value="signup"/>
+							<input type="hidden" name="email_link" value="https://teenporn24.net/email/"/>
+							<input type="submit" class="submit" value="Register"/>
+						</div>
+					</div>
+							</div>
+		</form>
+	</div>
